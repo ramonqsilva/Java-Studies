@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/IfElse/IfElse.iml" filepath="$PROJECT_DIR$/IfElse/IfElse.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java-Studies.iml" filepath="$PROJECT_DIR$/.idea/Java-Studies.iml" />
+      <module fileurl="file://$PROJECT_DIR$/doWhile/doWhile.iml" filepath="$PROJECT_DIR$/doWhile/doWhile.iml" />
+      <module fileurl="file://$PROJECT_DIR$/entradaDeDadosJOptionPane/entradaDeDadosJOptionPane.iml" filepath="$PROJECT_DIR$/entradaDeDadosJOptionPane/entradaDeDadosJOptionPane.iml" />
+      <module fileurl="file://$PROJECT_DIR$/for/for.iml" filepath="$PROJECT_DIR$/for/for.iml" />
+      <module fileurl="file://$PROJECT_DIR$/switchCase/switchCase.iml" filepath="$PROJECT_DIR$/switchCase/switchCase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/while/while.iml" filepath="$PROJECT_DIR$/while/while.iml" />
+    </modules>
+  </component>
+</project>
